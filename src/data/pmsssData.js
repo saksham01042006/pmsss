@@ -1111,7 +1111,7 @@ export const COUNSELING_STEPS = [
 ];
 
 export const HISTORICAL_STATISTICS = {
-  totalApplicants: 24500,
+  totalApplicants: 15000,
   engineeringSeats: 2800,
   nursingPharmacySeats: 1200,
   generalSeats: 1000,
